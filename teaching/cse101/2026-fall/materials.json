@@ -108,5 +108,25 @@
     "videos": [
       "https://meeting.tencent.com/crm/23myzexa63"
     ]
+  },
+  {
+    "number": 11,
+    "zh": "结构体",
+    "en": "Structures",
+    "slides": "lecture11.pdf",
+    "code": "chapter11.c",
+    "videos": [
+      "https://meeting.tencent.com/crm/23myzexa34"
+    ]
+  },
+  {
+    "number": 12,
+    "zh": "链表",
+    "en": "Linked Lists",
+    "slides": "lecture12.pdf",
+    "code": "chapter12.c",
+    "videos": [
+      "https://meeting.tencent.com/crm/KzZn3kJp1a"
+    ]
   }
 ]
