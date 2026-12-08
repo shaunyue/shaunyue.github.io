@@ -18,6 +18,12 @@ During my Ph.D., I was also a visiting student at the [Davis AI, Robotics, and E
 ## Recent News
 {: #news }
 
+Dec 2026
+: Soft Order-Preserving Imitation Learning from Observations has been accepted to AAAI 2027. We propose ROPI, a learning-from-observation method that uses regularized optimal transport to preserve the relative order of expert demonstrations. Congratulations to Chenyu!
+
+Dec 2026
+: REVIVE: Recovering Correct Minority Answers via Difference-Focused Verification has been accepted to AAAI 2027. REVIVE recovers correct answers overlooked by majority voting by verifying the key difference between candidates and adaptively selecting the winner with fewer sequential dependencies. Congratulations to Jiani!
+
 Sep 2026
 : I will serve as an AC at [ICLR 2027](https://iclr.cc/Conferences/2027/).
 
@@ -29,12 +35,6 @@ May 2026
 
 May 2026
 : [Learning to Explore: Scaling Agentic Reasoning via Exploration-Aware Policy Optimization](https://arxiv.org/pdf/2605.08978) is accepted to ICML 2026. We introduce a new post-training approach based on a Bayesian reward that equips agentic LLMs with clever exploration capabilities. Congratulations to Xingyuan!
-
-Jan 2026
-: [Less Is More: Clustered Cross-Covariance Control for Offline RL](https://openreview.net/forum?id=drOy5wi6Qq) is accepted to ICLR 2026. Congratulations to Nan!
-
-Jan 2026
-: [Context Learning for Multi-Agent Discussion](https://openreview.net/forum?id=EUu8TILWpR) is accepted to ICLR 2026. Congratulations to Xingyuan!
 {: .news-list }
 
 ## Publications <small class="pub-legend"><sup>\*</sup> Corresponding author · <sup>#</sup> Co-first author</small>
@@ -42,6 +42,12 @@ Jan 2026
 
 ### Conference Papers
 
+- **Soft Order-Preserving Imitation Learning from Observations**  
+  Chenyu Wang, Tingting Long, and **Sheng Yue**<sup>\*</sup>  
+  *The Forty-First AAAI Conference on Artificial Intelligence (**[AAAI](https://aaai.org/conference/aaai/aaai-27/)**), Montréal, Canada, Feb 16–23, 2027.*
+- **REVIVE: Recovering Correct Minority Answers via Difference-Focused Verification**  
+  Jiani Liu, Yuxuan Li, **Sheng Yue**<sup>\*</sup>, and Ju Ren  
+  *The Forty-First AAAI Conference on Artificial Intelligence (**[AAAI](https://aaai.org/conference/aaai/aaai-27/)**), Montréal, Canada, Feb 16–23, 2027.*
 - **[TIMA: Test-Time Internalization for Agentic Memory]()**  
   Xiaohang Sui, Yongjian Fu, Yizhe Zhao, **Sheng Yue**, and Ju Ren  
   *The Fortieth Annual Conference on Neural Information Processing Systems (**[NeurIPS](https://neurips.cc/Conferences/2026)**), Sydney, Australia, Dec 6–12, 2026.*
