@@ -19,10 +19,10 @@ During my Ph.D., I was also a visiting student at the [Davis AI, Robotics, and E
 {: #news }
 
 Dec 2026
-: Soft Order-Preserving Imitation Learning from Observations has been accepted to AAAI 2027. We propose ROPI, a learning-from-observation method that uses regularized optimal transport to preserve the relative order of expert demonstrations. Congratulations to Chenyu!
+: <a role="link" aria-disabled="true">Soft Order-Preserving Imitation Learning from Observations</a> has been accepted to AAAI 2027. We propose ROPI, a learning-from-observation method that uses regularized optimal transport to preserve the relative order of expert demonstrations. Congratulations to Chenyu!
 
 Dec 2026
-: REVIVE: Recovering Correct Minority Answers via Difference-Focused Verification has been accepted to AAAI 2027. REVIVE recovers correct answers overlooked by majority voting by verifying the key difference between candidates and adaptively selecting the winner with fewer sequential dependencies. Congratulations to Jiani!
+: <a role="link" aria-disabled="true">REVIVE: Recovering Correct Minority Answers via Difference-Focused Verification</a> has been accepted to AAAI 2027. REVIVE recovers correct answers overlooked by majority voting by verifying the key difference between candidates and adaptively selecting the winner with fewer sequential dependencies. Congratulations to Jiani!
 
 Sep 2026
 : I will serve as an AC at [ICLR 2027](https://iclr.cc/Conferences/2027/).
@@ -42,13 +42,13 @@ May 2026
 
 ### Conference Papers
 
-- **Soft Order-Preserving Imitation Learning from Observations**  
+- **<a role="link" aria-disabled="true">Soft Order-Preserving Imitation Learning from Observations</a>**  
   Chenyu Wang, Tingting Long, and **Sheng Yue**<sup>\*</sup>  
   *The Forty-First AAAI Conference on Artificial Intelligence (**[AAAI](https://aaai.org/conference/aaai/aaai-27/)**), Montréal, Canada, Feb 16–23, 2027.*
-- **REVIVE: Recovering Correct Minority Answers via Difference-Focused Verification**  
+- **<a role="link" aria-disabled="true">REVIVE: Recovering Correct Minority Answers via Difference-Focused Verification</a>**  
   Jiani Liu, Yuxuan Li, **Sheng Yue**<sup>\*</sup>, and Ju Ren  
   *The Forty-First AAAI Conference on Artificial Intelligence (**[AAAI](https://aaai.org/conference/aaai/aaai-27/)**), Montréal, Canada, Feb 16–23, 2027.*
-- **[TIMA: Test-Time Internalization for Agentic Memory]()**  
+- **[TIMA: Test-Time Internalization for Agentic Memory](https://openreview.net/pdf/cad433179cd5320f6de02a2b717ac2b9c5af236f.pdf)**  
   Xiaohang Sui, Yongjian Fu, Yizhe Zhao, **Sheng Yue**, and Ju Ren  
   *The Fortieth Annual Conference on Neural Information Processing Systems (**[NeurIPS](https://neurips.cc/Conferences/2026)**), Sydney, Australia, Dec 6–12, 2026.*
 - **[Robust Estimation of Sparse Numerical Vectors under Local Differential Privacy](https://arxiv.org/pdf/2607.27815)**  
