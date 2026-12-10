@@ -196,6 +196,11 @@ May 2026
 ## Grants
 {: #grants }
 
+1/2027–12/2030
+: **NSFC**  
+  **Cloud–Edge–End Collaborative Computing for Long-Horizon, High-Performance Intelligent Agents**  
+  *Subproject Leader · Key Project, Joint Fund for Regional Innovation and Development (区域创新发展联合基金重点支持项目)*
+
 1/2026–12/2029
 : **NSFC**  
   **Research on End-Cloud Collaborative Computing for LLM-based Agents**  
